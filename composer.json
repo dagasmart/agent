@@ -1,0 +1,36 @@
+{
+    "name": "dagasmart/agent",
+    "alias": "智院",
+    "description": "根据行业领域和应用场景，通过 prompt 编排低成本打造智能体。",
+    "type": "library",
+    "version": "1.0.0",
+    "keywords": ["bizadmin", "extension"],
+    "homepage": "https://github.com/dagasmart/agent",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Administrator",
+            "email": ""
+        }
+    ],
+    "require": {
+        "php": ">=8.0",
+        "dagasmart/bizadmin": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "DagaSmart\\Agent\\": "src/"
+        },
+        "files": [
+            "src/helpers.php"
+        ]
+    },
+    "extra": {
+        "bizadmin": "DagaSmart\\Agent\\AgentServiceProvider",
+        "laravel": {
+            "providers": [
+                "DagaSmart\\Agent\\AgentServiceProvider"
+            ]
+        }
+    }
+}
