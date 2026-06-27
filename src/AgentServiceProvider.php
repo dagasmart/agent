@@ -1,19 +1,19 @@
 <?php
+
 declare(strict_types=1);
+
 namespace DagaSmart\Agent;
 
-use Exception;
+use DagaSmart\BizAdmin\Extend\ServiceProvider;
 use DagaSmart\BizAdmin\Renderers\Form;
 use DagaSmart\BizAdmin\Renderers\TextControl;
-use DagaSmart\BizAdmin\Extend\ServiceProvider;
-
+use Exception;
 
 class AgentServiceProvider extends ServiceProvider
 {
-	protected $menu = [];
+    protected $menu = [];
 
     /**
-     * @return void
      * @throws Exception
      */
     public function register(): void
@@ -29,10 +29,10 @@ class AgentServiceProvider extends ServiceProvider
 
     }
 
-	public function settingForm(): ?Form
-	{
-	    return $this->baseSettingForm()->body([
+    public function settingForm(): ?Form
+    {
+        return $this->baseSettingForm()->body([
             TextControl::make()->name('value')->label('Value')->required(),
-	    ]);
-	}
+        ]);
+    }
 }
